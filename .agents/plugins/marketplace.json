@@ -1,0 +1,20 @@
+{
+  "name": "revell-codex",
+  "interface": {
+    "displayName": "Revell"
+  },
+  "plugins": [
+    {
+      "name": "revell",
+      "source": {
+        "source": "local",
+        "path": "./plugins/revell"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
