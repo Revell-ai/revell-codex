@@ -1,6 +1,6 @@
 {
   "name": "revell",
-  "version": "0.1.0-preview.1",
+  "version": "0.1.0-preview.2",
   "description": "Marketplace preview for the Revell Codex connector.",
   "interface": {
     "displayName": "Revell"

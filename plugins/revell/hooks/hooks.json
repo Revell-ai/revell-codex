@@ -1,0 +1,40 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$PLUGIN_DATA\" ] && [ -x \"$PLUGIN_DATA/bin/rosestone\" ]; then exec \"$PLUGIN_DATA/bin/rosestone\"; fi",
+            "commandWindows": "if ($env:PLUGIN_DATA) { $runtime = Join-Path $env:PLUGIN_DATA 'bin\\rosestone.exe'; if (Test-Path -LiteralPath $runtime -PathType Leaf) { & $runtime; exit $LASTEXITCODE } }"
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "matcher": "auto|manual",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$PLUGIN_DATA\" ] && [ -x \"$PLUGIN_DATA/bin/rosestone\" ]; then exec \"$PLUGIN_DATA/bin/rosestone\"; fi",
+            "commandWindows": "if ($env:PLUGIN_DATA) { $runtime = Join-Path $env:PLUGIN_DATA 'bin\\rosestone.exe'; if (Test-Path -LiteralPath $runtime -PathType Leaf) { & $runtime; exit $LASTEXITCODE } }"
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "matcher": "auto|manual",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -n \"$PLUGIN_DATA\" ] && [ -x \"$PLUGIN_DATA/bin/rosestone\" ]; then exec \"$PLUGIN_DATA/bin/rosestone\"; fi",
+            "commandWindows": "if ($env:PLUGIN_DATA) { $runtime = Join-Path $env:PLUGIN_DATA 'bin\\rosestone.exe'; if (Test-Path -LiteralPath $runtime -PathType Leaf) { & $runtime; exit $LASTEXITCODE } }"
+          }
+        ]
+      }
+    ]
+  }
+}
