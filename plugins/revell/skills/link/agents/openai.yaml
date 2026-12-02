@@ -1,0 +1,5 @@
+interface:
+  display_name: "Revell Link"
+  short_description: "Link this Codex agent to your Revell account"
+policy:
+  allow_implicit_invocation: false

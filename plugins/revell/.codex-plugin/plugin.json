@@ -1,0 +1,6 @@
+{
+  "name": "revell",
+  "version": "0.1.0-ruby.1",
+  "description": "Revell memory continuity, the Revell Ram, and domain status lines for Codex CLI.",
+  "mcpServers": "./.mcp.json"
+}
