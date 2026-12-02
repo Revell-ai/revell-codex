@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "revell": {
+      "url": "https://revell.ai/api/mcp",
+      "bearer_token_env_var": "REVELL_API_KEY"
+    }
+  }
+}
