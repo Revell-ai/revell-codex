@@ -1,6 +1,6 @@
 {
   "name": "revell",
-  "version": "0.1.0-ruby.3",
+  "version": "0.1.0-ruby.4",
   "description": "Revell gives agents persistent memory through verbatim payloads, with 100+ MCP tools, a pet Ram, and three statusline styles. Revell solves context compaction.",
   "interface": {
     "displayName": "Revell",
