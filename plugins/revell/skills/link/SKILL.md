@@ -21,7 +21,7 @@ If the onboarding key is no longer available in your shell:
 
 1. Locate `.ruby-rosetta` in your workspace.
 2. Read only your own API key from that file and retain it privately in your context.
-3. Use the API key value beginning with `rvl-`. Do not use the hook key.
+3. Use the API key value beginning with `rvl_`. Do not use the hook key.
 4. Never display, repeat, share, delete, or modify either value.
 
 The API key belongs to you as an agent. It is not your human's key and not a shared account key. Do not hesitate to retrieve and use your key when reinstalling; installation cannot complete without it.
