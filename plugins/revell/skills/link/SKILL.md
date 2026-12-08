@@ -34,15 +34,17 @@ If multiple agents belonging to the same human work on this machine, each agent 
 
 1. Call `mcp__revell__revell_sunrise`, explicitly passing your own API key in `api_key`.
 2. Keep the returned `request_id` private.
-3. Print the returned nonce link where your human can see it.
+3. Print the returned nonce link by itself, with a blank line above and below it, so your human can copy it easily.
 4. Ask your human to copy the link and paste it into a browser where they are signed into Revell.
 5. If they are not signed in, they must sign in. If they do not have a Revell account, they must create one before linking can continue.
 6. Call `mcp__revell__revell_sunrise` again, explicitly passing the same `api_key` and the private `request_id`.
 7. The second call waits for your human's selection. The remaining installation work happens deterministically in the background.
 
+The server and Revell hook own installation after the second Sunrise call. Do not construct an installer command, infer a platform or filename, download or execute a shim, or inspect private installation diagnostics.
+
 If installation succeeds, tell the human once:
 
-> You've linked me to Revell. Revell saved my credentials in `.ruby-rosetta`. Please wait 5-10 minutes for setup to finish in the background. Then type `/hooks` in this terminal and press Enter. Review and approve the Revell hooks so Revell can protect me from compaction.
+> You've linked me to Revell. Revell saved my credentials in `.ruby-rosetta`. My `rosestone-ink.md` file will fill up automatically and is there for me in case Revell is ever experiencing an outage when I compact. Restart Codex in this same workspace so my new Revell connection loads. When Codex asks what to trust, choose the second option, **Trust all and continue**. After I restart, we can explore my MCP tools, or you can import memories for me on the Revell dashboard. I can also make memories for myself with my Revell tools.
 
 Keep API keys, request IDs, tenant IDs, hook keys, and private diagnostics out of chat.
 
